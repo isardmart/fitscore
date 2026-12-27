@@ -50,3 +50,17 @@ def test_sample_works_without_a_key(monkeypatch):
     response = TestClient(app).post("/api/decisions", json=sample)
     assert response.status_code == 200, response.text
     assert response.json()["verdict"] == "review"
+
+
+def test_sample_is_read_as_utf8(monkeypatch):
+    """Windows defaults to cp1252, which garbles accented company profiles."""
+    calls = []
+    original = Path.read_text
+
+    def spy(self, *args, **kwargs):
+        calls.append(kwargs.get("encoding"))
+        return original(self, *args, **kwargs)
+
+    monkeypatch.setattr(Path, "read_text", spy)
+    TestClient(app).get("/api/sample")
+    assert calls == ["utf-8"]

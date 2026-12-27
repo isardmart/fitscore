@@ -21,7 +21,7 @@ app = FastAPI(title="fitscore")
 
 @app.get("/api/sample")
 def sample() -> dict:
-    return json.loads((ROOT / "samples" / "request.json").read_text())
+    return json.loads((ROOT / "samples" / "request.json").read_text(encoding="utf-8"))
 
 
 @app.post("/api/decisions")

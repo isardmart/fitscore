@@ -114,8 +114,6 @@ docker build -t fitscore .
 docker run -p 8000:8000 -e ANTHROPIC_API_KEY fitscore
 ```
 
-Build from a clean folder (without `web/node_modules`): there is no `.dockerignore`, so local modules would be copied into the image.
-
 ## Project layout
 
 | Path | Contents |
@@ -132,3 +130,7 @@ Build from a clean folder (without `web/node_modules`): there is no `.dockerigno
 - The opportunity is treated as untrusted input, and the model is told to ignore instructions inside it. That lowers the risk of prompt injection but does not remove it.
 - A verified quote exists in the text, but may not support the answer. Read the evidence before acting.
 - There is no authentication or rate limiting. Do not expose it with a live key as it is.
+
+## License
+
+[MIT](LICENSE)

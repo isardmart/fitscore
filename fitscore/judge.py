@@ -53,7 +53,7 @@ def replay_model(request: Request) -> Model | None:
     path = FIXTURES / f"{digest}.json"
     if not path.exists():
         return None
-    stored = path.read_text()
+    stored = path.read_text(encoding="utf-8")
     return FunctionModel(
         lambda messages, info: ModelResponse(parts=[TextPart(stored)]),
         model_name="replay",
