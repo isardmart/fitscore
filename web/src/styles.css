@@ -1,0 +1,15 @@
+:root { font-family: system-ui, sans-serif; color-scheme: light dark; --go: #1f7a4d; --review: #96670a; --no: #b0392e; }
+body { margin: 0; line-height: 1.5; }
+main { max-width: 42rem; margin: 0 auto; padding: 2rem 1rem; }
+label { display: block; font-weight: 600; }
+textarea { width: 100%; box-sizing: border-box; font: inherit; padding: .75rem; border-radius: 8px; }
+button { font: inherit; padding: .5rem 1.5rem; margin: .75rem 0; border-radius: 8px; cursor: pointer; }
+.verdict { display: flex; gap: 1rem; align-items: baseline; padding: .75rem 1rem; border-radius: 8px; color: #fff; }
+.verdict strong { font-size: 1.5rem; }
+.go { --tone: var(--go); } .review, .partial { --tone: var(--review); } .no-go, .no { --tone: var(--no); }
+.yes { --tone: var(--go); } .unknown { --tone: #666; }
+.verdict, .tag { background: var(--tone); }
+.tag { color: #fff; border-radius: 4px; padding: 0 .4rem; font-size: .8rem; }
+article { border-top: 1px solid #8884; padding: .75rem 0; }
+article p { margin: .25rem 0; }
+blockquote { margin: 0; padding-left: .75rem; border-left: 3px solid #8886; opacity: .8; }

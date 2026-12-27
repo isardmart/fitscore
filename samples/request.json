@@ -1,0 +1,14 @@
+{
+  "profile": {
+    "company": "Brightpath Studio",
+    "about": "Ten-person web and data studio. Works in English and Catalan. Python and React. No 24/7 support team.",
+    "criteria": [
+      {"id": "stack", "question": "Does the work match our Python and React skills?", "weight": 3},
+      {"id": "budget", "question": "Is the budget at least 50,000 EUR?", "weight": 2},
+      {"id": "timeline", "question": "Do we have at least 3 months to deliver?", "weight": 2},
+      {"id": "support", "question": "Can we meet the support terms without 24/7 cover?", "weight": 1, "dealbreaker": true},
+      {"id": "references", "question": "Can we meet the reference requirements?", "weight": 1}
+    ]
+  },
+  "opportunity": "Request for proposals: customer portal.\nWe need a web portal built with React and a Python API.\nBudget: 80,000 EUR. Kick-off in May, go-live eight weeks later.\nSupport is required on business days from 9:00 to 18:00.\nBidders should show previous work of a similar size."
+}

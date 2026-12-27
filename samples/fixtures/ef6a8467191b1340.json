@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "criterion_id": "stack",
+      "answer": "yes",
+      "reason": "React front end and Python API.",
+      "quote": "React and a Python API"
+    },
+    {
+      "criterion_id": "budget",
+      "answer": "yes",
+      "reason": "80,000 EUR is above the threshold.",
+      "quote": "Budget: 80,000 EUR"
+    },
+    {
+      "criterion_id": "timeline",
+      "answer": "no",
+      "reason": "Eight weeks is under three months.",
+      "quote": "go-live eight weeks later"
+    },
+    {
+      "criterion_id": "support",
+      "answer": "yes",
+      "reason": "Business hours only.",
+      "quote": "business days from 9:00 to 18:00"
+    },
+    {
+      "criterion_id": "references",
+      "answer": "unknown",
+      "reason": "The company description lists no previous projects.",
+      "quote": null
+    }
+  ]
+}
